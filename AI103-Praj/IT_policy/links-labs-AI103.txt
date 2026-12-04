@@ -1,0 +1,14 @@
+
+AI -103
+GitHub: 
+https://github.com/msadeedashraf/DSAI-AI103-Nov-2026-AM/tree/main/labs
+https://github.com/microsoftlearning/mslearn-ai-studio
+ 
+
+
+
+Create a generative AI app that uses tools | Develop generative AI solutions in Azure
+https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/Exercises/01-Explore-ai-studio.html
+https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/Exercises/02-model-catalog-evaluation.html
+https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/Exercises/04a-use-own-data.html(For submission)
+https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/Exercises/04b-finetune-model.html 
